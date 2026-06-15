@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Special Eureka — Official Site</title>
+  <meta name="description"
+    content="Special Eureka — modern solutions and projects by DomGit. Explore work, connect on social, and get in touch." />
+  <meta name="keywords" content="Special Eureka, DomGit, portfolio, projects, web, software" />
+  <link rel="canonical" href="https://domgit2017.github.io/My-website/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Special Eureka — Official Site" />
+  <meta property="og:description"
+    content="Modern solutions and projects by DomGit. Explore work, connect, and get in touch." />
+  <meta property="og:url" content="[domgit2017.github.io](https://domgit2017.github.io/special-eureka/)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image"
+    content="[domgit2017.github.io](https://domgit2017.github.io/special-eureka/og-image.jpg)" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Special Eureka — Official Site" />
+  <meta name="twitter:description" content="Modern solutions and projects by DomGit." />
+  <meta name="twitter:image"
+    content="[domgit2017.github.io](https://domgit2017.github.io/special-eureka/og-image.jpg)" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="[domgit2017.github.io](https://domgit2017.github.io/special-eureka/favicon.ico)" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "[schema.org](https://schema.org)",
+    "@type": "WebSite",
+    "name": "Special Eureka",
+    "url": "[domgit2017.github.io](https://domgit2017.github.io/special-eureka/)",
+    "sameAs": [
+      "[facebook.com](https://facebook.com/YOUR_HANDLE)",
+      "[twitter.com](https://twitter.com/YOUR_HANDLE)",
+      "[linkedin.com](https://www.linkedin.com/in/YOUR_HANDLE)",
+      "[instagram.com](https://www.instagram.com/YOUR_HANDLE)",
+      "[github.com](https://github.com/domgit2017)",
+      "[youtube.com](https://www.youtube.com/@YOUR_HANDLE)",
+      "[t.me](https://t.me/YOUR_HANDLE)"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Special Eureka",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "[domgit2017.github.io](https://domgit2017.github.io/special-eureka/logo.png)"
+      }
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0e1117;
+      --muted: #161b22;
+      --text: #e6edf3;
+      --sub: #9da5b4;
+      --brand: #2ea043;
+      --brand-2: #238636;
+      --link: #58a6ff;
+      --border: #30363d;
+      --max: 1080px;
+    }
+
+    /* Light Mode Variables */
+    .light-mode {
+      --bg: #ffffff;
+      --muted: #f5f5f5;
+      --text: #222222;
+      --sub: #666666;
+      --brand: #2ea043;
+      --brand-2: #238636;
+      --link: #0066cc;
+      --border: #dddddd;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+      line-height: 1.6
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none
+    }
+
+    a:hover {
+      text-decoration: underline
+    }
+
+    header {
+      background: linear-gradient(180deg, rgba(46, 160, 67, .12), transparent);
+      border-bottom: 1px solid var(--border)
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border)
+    }
+
+    .brand h1 {
+      font-size: 26px;
+      margin: 0
+    }
+
+    .menu a {
+      margin: 0 10px;
+      color: var(--text)
+    }
+
+    .hero {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 56px 16px 32px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      line-height: 1.15;
+      margin: 0 0 12px
+    }
+
+    .hero p {
+      color: var(--sub);
+      margin: 0 0 20px
+    }
+
+    .cta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--muted);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600
+    }
+
+    .btn.primary {
+      background: var(--brand);
+      border-color: var(--brand-2)
+    }
+
+    .btn.primary:hover {
+      background: var(--brand-2)
+    }
+
+    .card {
+      background: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px
+    }
+
+    section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px 16px
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px
+    }
+
+    .grid.cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    .grid.cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    @media (max-width:900px) {
+      .hero {
+        grid-template-columns: 1fr
+      }
+
+      .grid.cols-3 {
+        grid-template-columns: 1fr
+      }
+
+      .grid.cols-2 {
+        grid-template-columns: 1fr
+      }
+    }
+
+    h3 {
+      margin: 0 0 10px
+    }
+
+    .kpis {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .kpi {
+      flex: 1 1 160px;
+      border: 1px solid var(--border);
+      background: transparent;
+      border-radius: 12px;
+      padding: 14px
+    }
+
+    .kpi .value {
+      font-size: 22px;
+      font-weight: 700
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px
+    }
+
+    .socials a {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text)
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 16px;
+      color: var(--sub)
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto
+    }
+
+    /* WhatsApp Floating Button */
+    .wa-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      background: #25D366;
+      color: #fff;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, .3);
+      z-index: 999;
+      border: 0;
+      cursor: pointer
+    }
+
+    .wa-float:hover {
+      filter: brightness(0.95)
+    }
+
+    /* Contact form */
+    .form {
+      display: grid;
+      gap: 12px
+    }
+
+    .form input,
+    .form textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0b1220;
+      color: var(--text)
+    }
+
+    .form button {
+      justify-self: start
+    }
+
+    /* Subtle divider */
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 14px 0
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <img src="logo dom web.png" alt="Dom Web Solutions logo" />
+        <h1>Dom Web Solutions</h1>
+      </div>
+
+      <nav class="menu" aria-label="primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+
+        <button id="themeToggle" class="btn">
+          🌙 Dark
+        </button>
+      </nav>
+    </div>
+    <div class="hero">
+      <div>
+        <h2>Build. Ship. Improve.</h2>
+        <p>Dom Web Solutions delivers lean, modern solutions — from quick prototypes to production-grade apps.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Start a project</a>
+          <a class="btn" href="#work">View work</a>
+        </div>
+        <div class="divider"></div>
+        <div class="kpis">
+          <div class="kpi">
+            <div class="value">24h–72h</div>
+            <div class="label">Prototype turnaround</div>
+          </div>
+          <div class="kpi">
+            <div class="value">99.9%</div>
+            <div class="label">Uptime on managed sites</div>
+          </div>
+          <div class="kpi">
+            <div class="value">10+</div>
+            <div class="label">Projects shipped</div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Highlights</h3>
+        <ul>
+          <li>Responsive, accessible UI.</li>
+          <li>SEO-ready with Open Graph and Schema.</li>
+          <li>Fast-loading, lightweight, no frameworks.</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>About</h3>
+        <p>We focus on pragmatic engineering — solving the right problems with the simplest reliable tools. Clean
+          design, strong fundamentals, and measurable results.</p>
+      </div>
+      <div class="card">
+        <h3>Services</h3>
+        <ul>
+          <li>Web apps and landing pages</li>
+          <li>Integrations and automation</li>
+          <li>Performance and SEO tuning</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h3>Selected Work</h3>
+    <div class="grid cols-3">
+      <div class="card">
+        <strong>Project A</strong>
+        <p>Performance-focused landing page with 95+ Lighthouse scores.</p>
+        <a href="https://holytrinityinternationalmission.org/" rel="noopener" target="_blank">View</a>
+      </div>
+      <div class="card">
+        <strong>Project B</strong>
+        <p>Automation that saved hours per week using webhooks and scripts.</p>
+        <a href="[example.com](https://example.com)" rel="noopener" target="_blank">View</a>
+      </div>
+      <div class="card">
+        <strong>Project C</strong>
+        <p>Simple, maintainable SPA with clean API boundaries.</p>
+        <a href="[example.com](https://example.com)" rel="noopener" target="_blank">View</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="connect-title">
+    <h3 id="connect-title">Connect</h3>
+    <div class="socials">
+      <a href="[facebook.com](https://facebook.com/YOUR_HANDLE)" aria-label="Facebook" rel="me noopener"
+        target="_blank">Facebook</a>
+      <a href="[twitter.com](https://twitter.com/YOUR_HANDLE)" aria-label="X/Twitter" rel="me noopener"
+        target="_blank">X (Twitter)</a>
+      <a href="[linkedin.com](https://www.linkedin.com/in/YOUR_HANDLE)" aria-label="LinkedIn" rel="me noopener"
+        target="_blank">LinkedIn</a>
+      <a href="[instagram.com](https://www.instagram.com/YOUR_HANDLE)" aria-label="Instagram" rel="me noopener"
+        target="_blank">Instagram</a>
+      <a href="[github.com](https://github.com/domgit2017)" aria-label="GitHub" rel="me noopener"
+        target="_blank">GitHub</a>
+      <a href="[youtube.com](https://www.youtube.com/@YOUR_HANDLE)" aria-label="YouTube" rel="me noopener"
+        target="_blank">YouTube</a>
+      <a href="[t.me](https://t.me/YOUR_HANDLE)" aria-label="Telegram" rel="me noopener" target="_blank">Telegram</a>
+      <a href="[wa.me](https://wa.me/254700000000)" aria-label="WhatsApp" rel="me noopener" target="_blank">WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>Contact</h3>
+        <p>Email us or use the form. We typically reply within one business day.</p>
+
+        <p>
+          <a href="mailto:dkimani3@gmail.com">
+            dkimani3@gmail.com
+          </a><br>
+
+          <a href="mailto:support@domwebsolutions.com">
+            support@domwebsolutions.com
+          </a>
+        </p>
+        <strong>WhatsApp:</strong>
+        <a href="https://wa.me/254708026690?text=Hi%20Dom%20Web%20Solutions" target="_blank" rel="noopener">
+          +254 708 026 690
+        </a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Quick message</h3>
+        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+          <input type="text" name="name" placeholder="Your name" required>
+
+          <input type="email" name="_replyto" placeholder="Your email" required>
+
+          <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+
+          <input type="hidden" name="_subject" value="New inquiry from Dom Web Solutions">
+
+          <button class="btn primary" type="submit">
+            Send Message
+          </button>
+
+        </form>
+        <p style="color:#9da5b4;font-size:14px;margin-top:8px">domweb solutions</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+        <div>© <span id="y"></span> Dom Web Solutions. All rights reserved.</div>
+        <div><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#contact">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="wa-float" href="https://wa.me/254708026690?text=Hi%20Dom%20Web%20Solutions" target="_blank"
+    aria-label="Chat on WhatsApp">
+    <!-- WhatsApp SVG -->
+    <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <path fill="#fff"
+        d="M19.11 17.53c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.19-.24-.58-.5-.5-.67-.5-.17 0-.37-.02-.57-.02-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.49 1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.1 4.48.71.31 1.26.5 1.69.64.71.22 1.36.19 1.87.12.57-.08 1.77-.72 2.02-1.41.25-.69.25-1.28.17-1.41-.07-.13-.27-.2-.57-.35z" />
+      <path fill="#fff"
+        d="M26.7 5.3C23.9 2.5 20.2 1 16.2 1 8.4 1 2 7.4 2 15.2c0 2.5.7 4.8 1.9 6.8L2 31l9.2-1.9c1.9 1.1 4.2 1.8 6.7 1.8 7.8 0 14.2-6.3 14.2-14.1 0-3.9-1.6-7.6-4.4-10.5zM16 28.3c-2.3 0-4.4-.7-6.1-1.8l-.4-.2-5.4 1.1 1.1-5.3-.3-.4C3.7 19.9 3 17.6 3 15.2 3 8 8.9 2.1 16.2 2.1c3.4 0 6.6 1.3 9 3.7 2.4 2.4 3.8 5.6 3.8 9 0 7.3-5.9 13.5-13 13.5z" />
+    </svg>
+  </a>
+
+  <script>
+    document.getElementById('y').textContent =
+      new Date().getFullYear();
+
+    const toggleBtn =
+      document.getElementById('themeToggle');
+
+    const savedTheme =
+      localStorage.getItem('theme');
+
+    if (savedTheme === 'light') {
+      document.body.classList.add('light-mode');
+      toggleBtn.innerHTML = '☀️ Light';
+    }
+
+    toggleBtn.addEventListener('click', () => {
+
+      document.body.classList.toggle('light-mode');
+
+      if (document.body.classList.contains('light-mode')) {
+        localStorage.setItem('theme', 'light');
+        toggleBtn.innerHTML = '☀️ Light';
+      } else {
+        localStorage.setItem('theme', 'dark');
+        toggleBtn.innerHTML = '🌙 Dark';
+      }
+
+    });
+  </script>
+</body>
+
+</html>
